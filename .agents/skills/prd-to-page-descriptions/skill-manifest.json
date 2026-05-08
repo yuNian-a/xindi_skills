@@ -1,0 +1,16 @@
+{
+  "id": "prd-to-page-descriptions",
+  "name": "PRD to Page Descriptions",
+  "version": "1.0.0",
+  "description": "将产品需求文档（PRD）拆解为按页面划分的结构化自然语言描述，每个页面输出一个可独立复制的文本块",
+  "tags": [
+    "prd",
+    "ui-description",
+    "page-description",
+    "product-design"
+  ],
+  "files": [
+    "SKILL.md",
+    "references"
+  ]
+}

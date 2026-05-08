@@ -38,10 +38,13 @@ npm publish --access public
 
 ```bash
 # 列出所有可用的 skills
-npx finloop-news-skills list
+npx prd-to-page-descriptions list
 
-# 安装指定的 skill
-npx finloop-news-skills install finloop-news-skill
+# 安装到当前项目（.agents/skills/）
+npx prd-to-page-descriptions install prd-to-page-descriptions
+
+# 安装到全局 Cursor（~/.cursor/skills/）
+npx prd-to-page-descriptions install prd-to-page-descriptions --global
 ```
 
 ### 4. 更新版本
@@ -57,4 +60,3 @@ npx finloop-news-skills install finloop-news-skill
 - 确保 `.npmignore` 文件正确配置，避免发布不必要的文件
 - 发布前测试安装流程：`npm pack` 然后解压测试
 - 如果包名已被占用，需要修改 `package.json` 中的 `name` 字段
-
